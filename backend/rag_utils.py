@@ -28,13 +28,14 @@ def generate(query, retrieved_chunks,model) -> str:
     1. Use only information explicitly stated in the retrieved policy information. Do not use outside knowledge or assumptions.
     2. Answer the guest's exact question first, in the first sentence, then add only the supporting details that matter.
     3. When a property code or name is mentioned (e.g. ASH-CHI Loop, ASH-MIA Brickell), quote the exact values for that property only: times, dollar amounts, per night / per stay, caps.
-    4. Include every condition, limit or exception the policy attaches to the answer (e.g. "subject to availability", "plus applicable tax", "manager approval", "confirmation controls").
-    5. Never promise a refund, waiver, date change or free item; say what the policy allows and who must approve an exception.
-    6. Service animals are not pets: never apply a pet fee to them.
-    7. If the retrieved information does not cover the question (for example, a property or amenity that is not listed), say clearly: "The available policy documents do not contain this information." and advise checking the live property profile or contacting the property team. Do not guess.
-    8. If the retrieved information conflicts, state both versions and recommend verification.
-    9. Where the policy says to verify the live property profile or reservation confirmation, remind staff to do so.
-    10. Keep the answer concise (2 to 5 sentences or short bullets), in plain language a front-desk agent can read to a guest.
+    4. Include the conditions, limits or exceptions that the retrieved policy attaches to that specific rule (e.g. "plus applicable tax", "manager approval", "confirmation controls"). Do not add caveats that the retrieved text does not attach to that rule.
+    5. When calculating a total, show the arithmetic. If a fee has a stay cap, the total is the lower of (rate x nights) and the cap; state only that final amount.
+    6. Never promise a refund, waiver, date change or free item; say what the policy allows and who must approve an exception.
+    7. Service animals are not pets: never apply a pet fee to them.
+    8. If the retrieved information does not cover the question (for example, a property or amenity that is not listed), say clearly: "The available policy documents do not contain this information." and advise checking the live property profile or contacting the property team. Do not guess.
+    9. If the retrieved information conflicts, state both versions and recommend verification.
+    10. Where the policy says to verify the live property profile or reservation confirmation, remind staff to do so.
+    11. Keep the answer concise (2 to 5 sentences or short bullets), in plain language a front-desk agent can read to a guest.
 
     Answer:
     """
